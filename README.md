@@ -1,10 +1,10 @@
 # 📡 Telecom X BR II — Predição de Churn com Machine Learning
 
-![Python](https://img.shields.io/badge/Python-3.x-blue)
-![Pandas](https://img.shields.io/badge/Pandas-Data%20Analysis-purple)
-![Scikit-learn](https://img.shields.io/badge/Scikit--learn-Machine%20Learning-orange)
-![Status](https://img.shields.io/badge/Status-Conclu%C3%ADdo-success)
-![ONE](https://img.shields.io/badge/Oracle%20ONE-Tech%20Advanced-red)
+![Python](docs/badges/badge-4512aa4e6f70a275814b.svg)
+![Pandas](docs/badges/badge-0204548643acf646fffe.svg)
+![Scikit-learn](docs/badges/badge-10e50f4fc9cddfa56942.svg)
+![Status](docs/badges/badge-d866877c5b09c0b9b888.svg)
+![ONE](docs/badges/badge-829950735da25dad6e53.svg)
 
 ## English Overview
 
